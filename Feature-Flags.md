@@ -1,3 +1,7 @@
 # About
 
+Feature flags is a software tool that enables a product team to enable or disable (aka show or hide) specific product features on-demand. 
+
 # Exploration
+
+* nuxt-feature-toggle
