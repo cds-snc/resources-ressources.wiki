@@ -1,5 +1,3 @@
-<br>
-
 # About
 
 Feature flags is a software tool that enables a product team to enable or disable (aka show or hide) specific product features on-demand. 
@@ -19,9 +17,16 @@ Feature flags is a software tool that enables a product team to enable or disabl
 **STEP 1: Login to AWS Amplify**
 
 **STEP 2: Select the environment**\
-Select production or staging depending on which environment you which to toggle a feature for.
+Select production or staging depending on which environment you which to toggle a feature for.\
+Click the environment, then click **Management console**
 
 <img width="489" alt="Screenshot 2023-01-19 at 10 38 59 AM" src="https://user-images.githubusercontent.com/11035629/213486761-248104fa-606c-4f0d-86be-e42723bfcd15.png">
+
+**STEP 3: Go to Amplify**\
+Click **Amplify** (located near top left of window)
+
+<img width="480" alt="Screenshot 2023-01-19 at 10 47 32 AM" src="https://user-images.githubusercontent.com/11035629/213488752-50ab4105-d331-4846-b101-6469b7e3a00a.png">
+
 
 
 
