@@ -1,3 +1,4 @@
+
 # About
 
 Feature flags is a software tool that enables a product team to enable or disable (aka show or hide) specific product features on-demand. 
@@ -14,13 +15,13 @@ Feature flags is a software tool that enables a product team to enable or disabl
 
 <br>
 
-> ## Who are the users?
+## Who are the users?
 
->#  * Product/project managers
-> * Developers
-> * Other project administrators
+  * Product/project managers
+  * Developers
+  * Other project administrators
 
-<br>
+<br><br>
 
 > ## How to toggle a feature?
 
