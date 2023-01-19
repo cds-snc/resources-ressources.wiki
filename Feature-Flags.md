@@ -5,7 +5,7 @@ Feature flags is a software tool that enables a product team to enable or disabl
 
 <br>
 
-# Exploration
+# History
 
 * [nuxt-feature-toggle](https://www.npmjs.com/package/nuxt-feature-toggle)
 
