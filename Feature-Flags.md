@@ -26,12 +26,14 @@ Initially Learning Resources considered integrating a third-party feature flag s
 > ## How to toggle a feature?
 
 &nbsp;&nbsp; **STEP 1: Login to AWS Amplify**
+<br/>
 
 &nbsp;&nbsp;  **STEP 2: Select the environment**\
 &nbsp;&nbsp;  Select production or staging depending on which environment you which to toggle a feature for.\
-&nbsp;&nbsp;  Click the environment, then click **Management console**
+&nbsp;&nbsp;  Then click **Management console**
 
-&nbsp;&nbsp;  <img width="489" alt="Screenshot 2023-01-19 at 10 38 59 AM" src="https://user-images.githubusercontent.com/11035629/213486761-248104fa-606c-4f0d-86be-e42723bfcd15.png">
+&nbsp;&nbsp; <img width="486" alt="Screenshot 2023-01-26 at 10 31 12 AM" src="https://user-images.githubusercontent.com/11035629/214877661-c115d717-165d-4954-8d82-174fd55c3bc7.png">
+<br><br>
 
 &nbsp;&nbsp;  **STEP 3: Go to Amplify**\
 &nbsp;&nbsp;  Click **Amplify** (located near top left of window)
