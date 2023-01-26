@@ -45,7 +45,7 @@ _For example, for our staging website select **Learning Resources (Staging)**_
 
 > **STEP 5: Manage Environment Variables**
 * Click **Environment variables** (located in left menu)
-* Then, click **Manage variables** button (located top right)\
+* Then, click **Manage variables** (located top right)\
 &nbsp;&nbsp; <img width="526" alt="Screenshot 2023-01-26 at 10 42 06 AM" src="https://user-images.githubusercontent.com/11035629/214882361-727b9c81-f3e6-4248-93a7-d0eb81e2e7e8.png">
 <br><br>
 
