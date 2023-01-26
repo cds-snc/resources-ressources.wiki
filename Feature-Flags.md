@@ -6,6 +6,7 @@ Feature flags is a software technique that enables a product team to enable or d
 <br>
 
 # History and Decision
+[:octocat: Issue: Feature flags & toggling](https://github.com/cds-snc/resources-ressources/issues/300)
 
 [📑 Architecture Decision Record for Feature Flags](https://docs.google.com/document/d/1Er4M8WV1na6FyJoJVhqf_bGVHxQcTgdh-jFgYllS_xM/view)
 
