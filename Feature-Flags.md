@@ -50,7 +50,7 @@ _For example, for our staging website select **Learning Resources (Staging)**_
 <br><br>
 
 > **STEP 6: Toggle Feature**
-* Find the feature you want to toggle. _Features follow the naming convention of_ '`F_[FEATURE_NAME]`'
+* Find the [feature](https://docs.google.com/document/d/1SGSHOOLxUVJj34L1dUdUWEc6F_SLWPIv_4Uml2l5aRM/edit#heading=h.dsqce2ptx2hv) you want to toggle. _Features follow the naming convention of_ '`F_[FEATURE_NAME]`'
 * Enter a valid value into the input box to toggle the feature on or off.\
 &nbsp;&nbsp;&nbsp;&nbsp; - `true` | `1` | `{"isEnabled":true}` will turn the feature on\
 &nbsp;&nbsp;&nbsp;&nbsp; - `false` | `0` | `{"isEnabled":false}` will turn the feature off\
