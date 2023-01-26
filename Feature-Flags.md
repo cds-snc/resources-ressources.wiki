@@ -29,7 +29,7 @@ Initially Learning Resources considered integrating a third-party feature flag s
 <br><br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;  **STEP 2: Select the environment**\
-&nbsp;&nbsp;&nbsp;&nbsp;  - Select **LearningResource-Production** or **LearningResources-Staging** depending on which environment you which to toggle a feature for.\
+&nbsp;&nbsp;&nbsp;&nbsp;  ****Select **LearningResource-Production** or **LearningResources-Staging** depending on which environment you which to toggle a feature for.\
 &nbsp;&nbsp;&nbsp;&nbsp;  - Then click **Management console** within _AWSAdministratorAccess_
 <br><br>
 
