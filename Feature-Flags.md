@@ -27,18 +27,20 @@ Initially Learning Resources considered integrating a third-party feature flag s
 * Login using your single sign-on link
 <br>
 
-> ### STEP 2: Select the environment
+> ### STEP 2: Select an environment
 * Select **LearningResource-Production** or **LearningResources-Staging** depending on which environment you which to toggle a feature for.
 * Then click **Management console** within _AWSAdministratorAccess_
 <br>
 
 
 > ### STEP 3: Go to Amplify
-* Click **Amplify** (located near top left of window)
+* Click **AWS Amplify** \
+_If you don't see AWS Amplify, search for it in the search bar_
 <br>
 
-> ### STEP 4: Select the App
-* Think of the app as the domain you want to toggle a feature for
+> ### STEP 4: Select an app
+* Think of the app as the domain you want to toggle a feature for\
+(e.g. for our staging website select **Learning Resources (Staging)**)
 <br>
 
 > ### STEP 5: Manage Environment Variables
