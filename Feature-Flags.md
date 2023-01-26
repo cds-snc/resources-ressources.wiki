@@ -75,3 +75,16 @@ _For example, for our staging website select **Learning Resources (Staging)**_
 # For Developers
 
 ## How to create a new feature flag?
+
+> **STEP 1: Set feature name**
+* Set feature name in the `featureNames` in **constants.js**\
+Follow naming convention `F_[FEATURE_NAME]`
+
+> **STEP 2: Add feature to Nuxt ConfigRuntime**
+* Add feature name to `features` under `publicRuntimeConfig` in **nuxt.config.js** 
+* Example: 
+`
+features: {
+  [featureNames.F_MY_FEATURE]: process.env.F_MY_FEATURE
+}
+`
