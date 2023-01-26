@@ -24,6 +24,7 @@ Initially Learning Resources considered integrating a third-party feature flag s
 ## How to toggle a feature?
 
 >  ### STEP 1: Login to AWS Amplify
+* Login using your single sign-on link
 <br>
 
 > ### STEP 2: Select the environment
