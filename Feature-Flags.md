@@ -29,22 +29,24 @@ Initially Learning Resources considered integrating a third-party feature flag s
 <br><br>
 
 &nbsp;&nbsp;  **STEP 2: Select the environment**
-* &nbsp;&nbsp;  Select **LearningResource-Production** or **LearningResources-Staging** depending on which environment you which to toggle a feature for.
-* &nbsp;&nbsp;  Then click **Management console** within _AWSAdministratorAccess_
+* Select **LearningResource-Production** or **LearningResources-Staging** depending on which environment you which to toggle a feature for.
+* Then click **Management console** within _AWSAdministratorAccess_
 <br>
 
-&nbsp;&nbsp;  **STEP 3: Go to Amplify**\
-* &nbsp;&nbsp; Click **Amplify** (located near top left of window)
+
+&nbsp;&nbsp;  **STEP 3: Go to Amplify**
+* Click **Amplify** (located near top left of window)
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp; **STEP 4: Select the App**\
-&nbsp;&nbsp;&nbsp;&nbsp; - Think of the app as the domain you want to toggle a feature for\
-<br><br>
+&nbsp;&nbsp; **STEP 4: Select the App**
+* Think of the app as the domain you want to toggle a feature for
+<br>
 
 &nbsp;&nbsp; **STEP 5: Manage Environment Variables**
-* &nbsp;&nbsp; Click **Environment variables** (located in left menu)
-* &nbsp;&nbsp; Then, click **Manage variables** button (located top right)\
+* Click **Environment variables** (located in left menu)
+* Then, click **Manage variables** button (located top right)\
 &nbsp;&nbsp; <img width="526" alt="Screenshot 2023-01-26 at 10 42 06 AM" src="https://user-images.githubusercontent.com/11035629/214882361-727b9c81-f3e6-4248-93a7-d0eb81e2e7e8.png">
+<br><br>
 
 &nbsp;&nbsp;&nbsp;&nbsp; **STEP 6: Toggle Feature**\
 &nbsp;&nbsp;&nbsp;&nbsp; - Find the feature you want to toggle. _Features follow the naming convention of_ '`F_[FEATURE_NAME]`'\
