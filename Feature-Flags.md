@@ -25,22 +25,20 @@ Initially Learning Resources considered integrating a third-party feature flag s
 
 > ## How to toggle a feature?
 
-&nbsp;&nbsp;&nbsp;&nbsp; **STEP 1: Login to AWS Amplify**
+&nbsp;&nbsp; **STEP 1: Login to AWS Amplify**
 <br><br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;  **STEP 2: Select the environment**\
-* &nbsp;&nbsp;&nbsp;&nbsp;  Select **LearningResource-Production** or **LearningResources-Staging** depending on which environment you which to toggle a feature for.\
-&nbsp;&nbsp;&nbsp;&nbsp;  - Then click **Management console** within _AWSAdministratorAccess_
-<br><br>
+&nbsp;&nbsp;  **STEP 2: Select the environment**
+* &nbsp;&nbsp;  Select **LearningResource-Production** or **LearningResources-Staging** depending on which environment you which to toggle a feature for.
+* &nbsp;&nbsp;  Then click **Management console** within _AWSAdministratorAccess_
+<br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;  **STEP 3: Go to Amplify**\
-&nbsp;&nbsp;&nbsp;&nbsp;  - Click **Amplify** (located near top left of window)
-
-<br><br>
+&nbsp;&nbsp;  **STEP 3: Go to Amplify**\
+* &nbsp;&nbsp; Click **Amplify** (located near top left of window)
+<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp; **STEP 4: Select the App**\
 &nbsp;&nbsp;&nbsp;&nbsp; - Think of the app as the domain you want to toggle a feature for\
-&nbsp;&nbsp;&nbsp;&nbsp; <img width="506" alt="Screenshot 2023-01-26 at 10 38 48 AM" src="https://user-images.githubusercontent.com/11035629/214879542-1b349b1c-5221-49c9-bcd8-e5b4af23bcaa.png">
 <br><br>
 
 &nbsp;&nbsp; **STEP 5: Manage Environment Variables**
@@ -51,8 +49,8 @@ Initially Learning Resources considered integrating a third-party feature flag s
 &nbsp;&nbsp;&nbsp;&nbsp; **STEP 6: Toggle Feature**\
 &nbsp;&nbsp;&nbsp;&nbsp; - Find the feature you want to toggle. _Features follow the naming convention of_ '`F_[FEATURE_NAME]`'\
 &nbsp;&nbsp;&nbsp;&nbsp; - Type in the value input to toggle the feature on or off.
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - **true** | **1** | **{"isEnabled":true} ** will turn the feature on\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - **false** | **0** | `**{"isEnabled:false"}**` will turn the feature off\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - `true` | `1` | `{"isEnabled":true}` will turn the feature on\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - `false` | `0` | `{"isEnabled":false}` will turn the feature off\
 
 
 
