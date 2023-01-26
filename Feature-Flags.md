@@ -48,7 +48,7 @@ Initially Learning Resources considered integrating a third-party feature flag s
 
 > ### STEP 6: Toggle Feature
 * Find the feature you want to toggle. _Features follow the naming convention of_ '`F_[FEATURE_NAME]`'
-* Type in the value input to toggle the feature on or off.\
+* Enter a valid value into the input box to toggle the feature on or off.\
 &nbsp;&nbsp;&nbsp;&nbsp; - `true` | `1` | `{"isEnabled":true}` will turn the feature on\
 &nbsp;&nbsp;&nbsp;&nbsp; - `false` | `0` | `{"isEnabled":false}` will turn the feature off\
 &nbsp;&nbsp;&nbsp;&nbsp; <img width="284" alt="Screenshot 2023-01-26 at 11 31 59 AM" src="https://user-images.githubusercontent.com/11035629/214893338-be1881fc-9403-4702-a365-0e9dd62cef3a.png">
