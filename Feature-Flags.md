@@ -40,7 +40,7 @@ _If you don't see AWS Amplify, search for it in the search bar_
 
 > ### STEP 4: Select an app
 * Think of the app as the domain you want to toggle a feature for\
-(e.g. for our staging website select **Learning Resources (Staging)**)
+_For example, for our staging website select **Learning Resources (Staging)**_
 <br>
 
 > ### STEP 5: Manage Environment Variables
