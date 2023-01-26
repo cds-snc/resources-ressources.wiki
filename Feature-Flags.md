@@ -58,7 +58,7 @@ _For example, for our staging website select **Learning Resources (Staging)**_
 * Click **Save** button, to save changes
 <br><br>
 
-> **LAST STEP: Redeploy the app**
+> **LAST STEP: Redeploy the app**\
 &nbsp;&nbsp; Redeploy the app you just set the flags for
 * Use breadcrumbs to go back to app's main page
 * Click **Hosting environments**, then click **Deploy** (the green subway nav)
@@ -79,12 +79,18 @@ _For example, for our staging website select **Learning Resources (Staging)**_
 > **STEP 1: Set feature name**
 * Set feature name in the `featureNames` in **constants.js**\
 Follow naming convention `F_[FEATURE_NAME]`
+<br>
 
 > **STEP 2: Add feature to Nuxt ConfigRuntime**
-* Add feature name to `features` under `publicRuntimeConfig` in **nuxt.config.js** 
-* Example: 
+* Add feature name to `features` under `publicRuntimeConfig` in **nuxt.config.js** \
+Example: 
 `
 features: {
-  [featureNames.F_MY_FEATURE]: process.env.F_MY_FEATURE
+  [featureNames.F_MY_FEATURE]: process.env.F_MY_FEATURE\
 }
 `
+<br>
+
+> **STEP 3: Add feature to Amplify environment variables**
+* The variable name should be the same as the one you defined in code
+* Add the variable to both staging _and_ production environments
