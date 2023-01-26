@@ -13,9 +13,7 @@ Initially Learning Resources considered integrating a third-party feature flag s
 
 # For Users
 
-<br>
-
-> ## Who are the users?
+## Who are the users?
 
   * Product/project managers
   * Developers
@@ -23,36 +21,36 @@ Initially Learning Resources considered integrating a third-party feature flag s
 
 <br><br>
 
-> ## How to toggle a feature?
+## How to toggle a feature?
 
-&nbsp;&nbsp; **STEP 1: Login to AWS Amplify**
-<br><br>
+>  ### STEP 1: Login to AWS Amplify
+<br>
 
-&nbsp;&nbsp;  **STEP 2: Select the environment**
+> ### STEP 2: Select the environment
 * Select **LearningResource-Production** or **LearningResources-Staging** depending on which environment you which to toggle a feature for.
 * Then click **Management console** within _AWSAdministratorAccess_
 <br>
 
 
-&nbsp;&nbsp;  **STEP 3: Go to Amplify**
+> ### STEP 3: Go to Amplify
 * Click **Amplify** (located near top left of window)
 <br>
 
-&nbsp;&nbsp; **STEP 4: Select the App**
+> ### STEP 4: Select the App
 * Think of the app as the domain you want to toggle a feature for
 <br>
 
-&nbsp;&nbsp; **STEP 5: Manage Environment Variables**
+> ### STEP 5: Manage Environment Variables
 * Click **Environment variables** (located in left menu)
 * Then, click **Manage variables** button (located top right)\
 &nbsp;&nbsp; <img width="526" alt="Screenshot 2023-01-26 at 10 42 06 AM" src="https://user-images.githubusercontent.com/11035629/214882361-727b9c81-f3e6-4248-93a7-d0eb81e2e7e8.png">
 <br><br>
 
-&nbsp;&nbsp;&nbsp;&nbsp; **STEP 6: Toggle Feature**\
-&nbsp;&nbsp;&nbsp;&nbsp; - Find the feature you want to toggle. _Features follow the naming convention of_ '`F_[FEATURE_NAME]`'\
-&nbsp;&nbsp;&nbsp;&nbsp; - Type in the value input to toggle the feature on or off.
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - `true` | `1` | `{"isEnabled":true}` will turn the feature on\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - `false` | `0` | `{"isEnabled":false}` will turn the feature off\
+> ### STEP 6: Toggle Feature
+* Find the feature you want to toggle. _Features follow the naming convention of_ '`F_[FEATURE_NAME]`'
+* Type in the value input to toggle the feature on or off.
+&nbsp;&nbsp;&nbsp;&nbsp; - `true` | `1` | `{"isEnabled":true}` will turn the feature on\
+&nbsp;&nbsp;&nbsp;&nbsp; - `false` | `0` | `{"isEnabled":false}` will turn the feature off\
 
 
 
