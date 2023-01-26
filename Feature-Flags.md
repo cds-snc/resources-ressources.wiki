@@ -26,7 +26,7 @@ Initially Learning Resources considered integrating a third-party feature flag s
 > ## How to toggle a feature?
 
 &nbsp;&nbsp; **STEP 1: Login to AWS Amplify**
-<br/>
+<br><br>
 
 &nbsp;&nbsp;  **STEP 2: Select the environment**\
 &nbsp;&nbsp;  Select production or staging depending on which environment you which to toggle a feature for.\
@@ -39,6 +39,17 @@ Initially Learning Resources considered integrating a third-party feature flag s
 &nbsp;&nbsp;  Click **Amplify** (located near top left of window)
 
 &nbsp;&nbsp; <img width="480" alt="Screenshot 2023-01-19 at 10 47 32 AM" src="https://user-images.githubusercontent.com/11035629/213488752-50ab4105-d331-4846-b101-6469b7e3a00a.png">
+<br><br>
+
+&nbsp;&nbsp; **STEP 4: Select the App**\
+&nbsp;&nbsp; Think of the app as the domain you want to toggle a feature for\
+&nbsp;&nbsp; <img width="506" alt="Screenshot 2023-01-26 at 10 38 48 AM" src="https://user-images.githubusercontent.com/11035629/214879542-1b349b1c-5221-49c9-bcd8-e5b4af23bcaa.png">
+<br><br>
+
+&nbsp;&nbsp; **STEP 5: Manage Environment Variables**\
+&nbsp;&nbsp; Click **Environment variables** (located in left menu)\
+&nbsp;&nbsp; Then, click **Manage variables** button (located top right)\
+
 
 
 
