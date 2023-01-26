@@ -92,7 +92,11 @@ features: {
 <br>
 
 > **STEP 3: Add feature to Amplify environment variables**
-* Add the variable to both staging _and_ production environments
+* Add the variable to both staging _and_ production environments\
 _The variable name should be the same as the one you defined in code_
+<br>
 
-> STEP 4: 
+> **LAST STEP: Wrap your feature in a feature tag**
+* Wrap your component or html with `<feature></feature>`\
+Example: `<feature :name=F_MY_FEATURE><featureComponent/></feature>`\
+_Now your feature is ready to be toggled in AWS Amplify_
