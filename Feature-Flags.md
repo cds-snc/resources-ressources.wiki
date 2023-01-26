@@ -6,7 +6,7 @@ Feature flags is a software tool that enables a product team to enable or disabl
 <br>
 
 # History
-Initially Learning Resources considered integrating a third-party feature flag solution called [nuxt-feature-toggle](https://www.npmjs.com/package/nuxt-feature-toggle). This solution was easy to integrate and use, however it lacked the capability to pass more customized options to flagged components. This limitation along with the other future extensibility limitations led Learning Resources to implement an in-house solution that replicates the intuitive integration / usability of nuxt-feature-toggle but with room for future extensibility.  
+Initially Learning Resources considered integrating a third-party feature flag solution called [nuxt-feature-toggle](https://www.npmjs.com/package/nuxt-feature-toggle). This solution was easy to integrate and use, however it lacked the capability to pass more customized options to flagged components. This limitation along with the other future extensibility considerations led Learning Resources to implement an in-house solution that replicates the intuitive integration / usability of nuxt-feature-toggle but with room for future extensibility.  
 
 
 <br>
