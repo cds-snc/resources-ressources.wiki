@@ -19,7 +19,7 @@ Initially Learning Resources considered integrating a third-party feature flag s
   * Developers
   * Other project administrators
 
-<br><br>
+<br>
 
 ## How to toggle a feature?
 
