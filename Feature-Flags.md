@@ -90,7 +90,7 @@ Follow naming convention `F_[FEATURE_NAME]`
 Example: 
 `
 features: {
-  [featureNames.F_MY_FEATURE]: process.env.F_MY_FEATURE\
+  [featureNames.F_MY_FEATURE]: process.env.F_MY_FEATURE
 }
 `
 <br>
