@@ -62,7 +62,7 @@ _For example, for our staging website select **Learning Resources (Staging)**_
 * Click **Save** button, to save changes
 <br><br>
 
-> **LAST STEP: Redeploy the app**\
+> **FINAL STEP: Redeploy the app**\
 &nbsp;&nbsp; Redeploy the app you just set the flags for
 * Use breadcrumbs to go back to app's main page
 * Click **Hosting environments**, then click **Deploy** (the green subway nav)
@@ -100,7 +100,7 @@ features: {
 _The variable name should be the same as the one you defined in code_
 <br>
 
-> **LAST STEP: Wrap your feature in a feature tag**
+> **FINAL STEP: Wrap your feature in a feature tag**
 * Wrap your component or html with `<feature></feature>`\
 Example: `<feature :name=F_MY_FEATURE><featureComponent/></feature>`\
 _Now your feature is ready to be toggled in AWS Amplify_
