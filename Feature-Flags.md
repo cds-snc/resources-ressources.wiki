@@ -63,7 +63,7 @@ _For example, for our staging website select **Learning Resources (Staging)**_
 <br><br>
 
 > **FINAL STEP: Redeploy the app**\
-Redeploy the app you just set the flags for
+Redeploy the app for the flags to take effect
 * Use breadcrumbs to go back to app's main page
 * Click **Hosting environments**, then click **Deploy** (the green subway nav)
 * Click **Redeploy this version**
