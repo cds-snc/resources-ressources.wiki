@@ -11,4 +11,5 @@ Before merging:
 
 # Creating Releases
 [draft]
-To create a release, open a pull request to merge `staging` into `main`, using the release template
+To create a release, open a pull request to merge `staging` into `main`, using the release template.
+[Here is a link you can use](https://github.com/cds-snc/resources-ressources/compare/main...staging?template=release_template.md) for your own convenience, it's prepopulated with the branches and release template.
