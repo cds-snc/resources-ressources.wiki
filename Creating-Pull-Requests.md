@@ -1,0 +1,9 @@
+# Creating Pull Requests
+To open a Pull Request, make sure you are merging your PR into the `staging` branch.
+
+Before merging:
+
+- Make sure your PR is **passing**
+- It is **highly recommended** to ask for a PR Review before merging.
+- AWS Amplify will create a PR Preview URL for your changes. Take note that it is _not currently possible_ to test the language switcher on this preview URL.
+- Once approvals are in place, **squash your commits** and merge the branch into staging
