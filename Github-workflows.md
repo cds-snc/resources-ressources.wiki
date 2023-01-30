@@ -12,7 +12,7 @@ Before merging:
 # Creating Releases
 _[draft]_
 
-
+### 1. Create a Release PR
 [**Create a Release Pull Request**](https://github.com/cds-snc/resources-ressources/compare/main...staging?template=release_template.md) - use this for your own convenience, it's prepopulated with the branches and release template.
 
 
@@ -28,3 +28,21 @@ I find it useful to update the tag instructions with the new version number as w
 git tag -a vx.x.x -m "<Descriptive title listing the changes to be released>"
 git push --tags
 ```
+
+### 2. Obtain approvals
+
+#### 2a Prepare release notes
+
+### 3. Merge the PR
+Use merge commit (do not squash commits)
+
+### 4. Tag the PR
+
+### 5. Publish the release notes
+Update the drafted release notes by linking it to the correct tag and publish the release
+
+### 6. You're done
+
+- Check everything
+- Status monitors
+- Send an update on slack
