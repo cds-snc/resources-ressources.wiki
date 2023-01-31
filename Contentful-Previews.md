@@ -1,9 +1,14 @@
 # Contentful Previews
 
-Previewing content that is currently in draft in Contentful
+Contentful previews enable resources still in the draft stage on Contentful to be rendered on a dedicated preview environment without the need for content to be in the published stage and shown in the staging environment.
+
 
 ## History
 :octocat: Issue: [Implement contentful previews](https://github.com/cds-snc/resources-ressources/issues/230)
+
+We have been using [Contentful](https://www.contentful.com/) to manage our content. It provides us with an API so developers can design the website and pull the content as necessary. A downside to having the content delivered via API is that content designers are unable to preview their content changes and see how it works with the website without first having to publish.
+
+Contenful does provide a few ways to 
 
 ```bash
 PREVIEW_ENV=true
