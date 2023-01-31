@@ -11,10 +11,13 @@ We have been using [Contentful](https://www.contentful.com/) to manage our conte
 Contentful does provide a few ways to view unpublished content-- one of the simplest ways is through their [preview API](https://www.contentful.com/help/setup-content-preview/), a separate endpoint from their production API.
 
 
-
+## Setup
+The codebase now has the ability to show contentful work in progress on a live preview environment. To set this up, we rely on an environment variable called `PREVIEW_ENV` to be set to true.
 ```bash
 PREVIEW_ENV=true
 ```
+
+
 
 ### FAQ
 **Can I see UI and other frontend updates in Preview?**
