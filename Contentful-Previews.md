@@ -19,6 +19,19 @@ PREVIEW_ENV=true
 contentful_cpa_access_token=<preview access token>
 ```
 
+## How it works
+You still need the regular, production contentful access token to be set as this is needed during build. When `nuxt generate` is run, it pulls the published content to generate the static files.
+
+Once your webserver is running, hitting the website will show you published data unless:
+1. You have a `preview` as a subdomain in your URL (e.g. http://en.preview.learning-resources:3000/)
+2. You are querying for `preview` in your query parameters (e.g. http://en.learning-resources:3000/topic/accessibility?preview=true)
+
+```bash
+npm run generate
+npm run start
+```
+
+
 
 ### FAQ
 **Can I see UI and other frontend updates in Preview?**
