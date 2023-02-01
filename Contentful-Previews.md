@@ -18,7 +18,7 @@ Contentful does provide a few ways to view unpublished content-- one of the simp
 
 
 ## Setup
-The codebase now has the ability to show contentful work in progress on a live preview environment. To set this up, we rely on an environment variable called `PREVIEW_ENV` to be set to true. Once this is set, you will have to make sure that the access tokens for the preview environment as set as well, as they will be needed to query the contentful preview API.
+The codebase now has the ability to show contentful work in progress on a live preview environment. To set this up, we rely on an environment variable called `PREVIEW_ENV` to be set to true. Once this is set, you will have to make sure that the access tokens for the preview environment are set as well, as they will be needed to query the Contentful preview API.
 
 ```bash
 PREVIEW_ENV=true
