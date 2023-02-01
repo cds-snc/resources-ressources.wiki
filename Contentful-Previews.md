@@ -10,7 +10,7 @@ The preview environment is currently accessible through
 You will need a username and password to access the preview environment. You can find this information in our LastPass under `Shared-LearningResources`
 
 ## History
-:octocat: Issue: [Implement contentful previews](https://github.com/cds-snc/resources-ressources/issues/230)
+:octocat: Issue: [Implement Contentful previews](https://github.com/cds-snc/resources-ressources/issues/230)
 
 We have been using [Contentful](https://www.contentful.com/) to manage our content. It provides us with an API so developers can design the website and pull the content as necessary. A downside to having the content delivered via API is that content designers are unable to preview their content changes and see how it works with the website without first having to publish.
 
@@ -18,7 +18,7 @@ Contentful does provide a few ways to view unpublished content-- one of the simp
 
 
 ## Setup
-The codebase now has the ability to show contentful work in progress on a live preview environment. To set this up, we rely on an environment variable called `PREVIEW_ENV` to be set to true. Once this is set, you will have to make sure that the access tokens for the preview environment are set as well, as they will be needed to query the Contentful preview API.
+The codebase now has the ability to show Contentful work in progress on a live preview environment. To set this up, we rely on an environment variable called `PREVIEW_ENV` to be set to true. Once this is set, you will have to make sure that the access tokens for the preview environment are set as well, as they will be needed to query the Contentful preview API.
 
 ```bash
 PREVIEW_ENV=true
@@ -26,7 +26,7 @@ contentful_cpa_access_token=<preview access token>
 ```
 
 ## How it works
-You still need the regular, production contentful access token to be set as this is needed during build. When `nuxt generate` is run, it pulls the published content to generate the static files.
+You still need the regular, production Contentful access token to be set as this is needed during build. When `nuxt generate` is run, it pulls the published content to generate the static files.
 
 Once your webserver is running, hitting the website will show you published data unless:
 1. You have a `preview` as a subdomain in your URL (e.g. http://en.preview.learning-resources:3000/)
