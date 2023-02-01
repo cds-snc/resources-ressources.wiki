@@ -2,6 +2,12 @@
 
 Contentful previews enable work in progress on Contentful to be rendered on a dedicated preview environment without the need for content to be in the published stage and shown in the staging environment.
 
+## Accessing the preview environment
+The preview environment is currently accessible through
+- **EN** - https://preview.resources.cdssandbox.xyz/
+- **FR** - https://preview.ressources.cdssandbox.xyz/
+
+You will need a username and password to access the preview environment. You can find this information in our LastPass under `Shared-LearningResources`
 
 ## History
 :octocat: Issue: [Implement contentful previews](https://github.com/cds-snc/resources-ressources/issues/230)
