@@ -10,7 +10,6 @@ Before merging:
 
 
 # Creating Releases
-_[draft]_
 
 ### 1. Create a Release PR
 [**Create a Release Pull Request**](https://github.com/cds-snc/resources-ressources/compare/main...staging?template=release_template.md) - use this for your own convenience, it's prepopulated with the branches and release template.
