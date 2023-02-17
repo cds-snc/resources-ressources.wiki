@@ -49,14 +49,14 @@ via the pull request page
 <br>
 
 
-> **STEP 4. Merge staging into main**\
+> **STEP 4: Merge staging into main**\
 via the pull request page
 * Click **Create a merge commit** to merge\
 _Important: Do not merge using **Squash and merge**_
 
-### 4. Tag the PR
+> **STEP 5: Tag the PR**
 
-### 5. Publish the release notes
+> **STEP 6: Publish the release notes**
 Update the drafted release notes by linking it to the correct tag and publish the release
 
 ### 6. You're done
