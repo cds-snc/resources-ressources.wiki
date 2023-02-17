@@ -30,6 +30,7 @@ This walkthrough will enable you update the production website by creating a rel
 _Note: Ensure "base:`main` <- compare:`staging`" aka "into `main` from `staging`"_
 * Set release subject\
 _Format: `[Release] <Descriptive title>`_
+_Example: [Release] A11y enhancements and refactors_
 <br>
 
 > **STEP 2: Prepare release notes**\
