@@ -16,9 +16,10 @@ _Note: not mandatory, but it's best practice_
 * Click **Squash and merge**, to merge your branch into the `staging` branch.\
 _Hint: If you don't see **Squash and merge**, click the dropdown arrow._
 <br>
+<br>
 
 
-# Creating Releases
+# How to: Create a release
 
 ### 1. Create a Release PR
 [**Create a Release Pull Request**](https://github.com/cds-snc/resources-ressources/compare/main...staging?template=release_template.md) - use this for your own convenience, it's prepopulated with the branches and release template.
