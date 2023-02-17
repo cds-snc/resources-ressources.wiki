@@ -25,7 +25,7 @@ Initially Learning Resources considered integrating a third-party feature flag s
 
 <br>
 
-## How-to: toggle a feature
+## How to: toggle a feature
 
 > **STEP 1: Login to AWS Amplify**
 * Login using your single sign-on link
@@ -78,7 +78,7 @@ Redeploy the app for the flags to take effect
 
 # For Developers
 
-## How-to: create a new feature flag
+## How to: create a new feature flag
 
 > **STEP 1: Set feature name**
 * Set feature name in the `featureNames` in **constants.js**\
