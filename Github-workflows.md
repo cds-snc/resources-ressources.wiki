@@ -1,4 +1,4 @@
-# How to: Update Staging
+# How to: Update staging
 
 > **STEP 1: Conduct pre-merge checks**
 * Ensure your branch is merging into the `staging` branch.
@@ -19,7 +19,7 @@ _Hint: If you don't see **Squash and merge**, click the dropdown arrow._
 <br>
 
 
-# How to: Update Prod
+# How to: Update prod
 \
 This walkthrough will enable you update the production website by creating a release via Github.\
 <br>
