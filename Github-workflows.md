@@ -30,11 +30,6 @@ _Format: `[Release] <Descriptive title>`_
 
 The release template has some handy information, including links to test out the changes scheduled for release.
 
-I find it useful to update the tag instructions with the new version number as well:
-```
-git tag -a vx.x.x -m "<Descriptive title listing the changes to be released>"
-git push --tags
-```
 > **STEP 2: Prepare release notes**\
 via the [Releases](https://github.com/cds-snc/resources-ressources/releases) page
 * Click **Draft a new release**
@@ -67,8 +62,12 @@ git push --tags
 ```
 <br>
 
-> **STEP 6: Publish the release notes**
-*Update the drafted release notes by linking it to the correct tag and publish the release
+> **STEP 6: Publish the release notes**\
+via the draft release page
+* Click **Choose a tag**, to set the tag
+* Set Release title\
+_Format: vX.X.X - Month DD, YYYY [phase]_
+_Example: v2.2.0 - January 26, 2023 [Alpha II]_
 <br>
 
 > **FINAL STEP: Tidy up**
