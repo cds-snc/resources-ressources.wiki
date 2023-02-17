@@ -1,4 +1,4 @@
-# How to: Update staging
+# How to: Update Staging
 
 > **STEP 1: Conduct pre-merge checks**
 * Ensure your branch is merging into the `staging` branch.
