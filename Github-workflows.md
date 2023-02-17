@@ -19,7 +19,7 @@ _Hint: If you don't see **Squash and merge**, click the dropdown arrow._
 <br>
 
 
-# How to: Release to Prod
+# How to: Update Prod aka Release
 
 > **STEP 1: Create a release pull request**\
 [Release Pull Request template](https://github.com/cds-snc/resources-ressources/compare/main...staging?template=release_template.md)
