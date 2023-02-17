@@ -1,9 +1,9 @@
 # How to: Update staging
 
 > **STEP 1: Conduct pre-merge checks**
-* Ensure your branch is merging into the `staging` branch.
-* Ensure your PR passes all Github checks.
-* Review the generated AWS Amplify preview site.\
+* Ensure your branch is merging into the `staging` branch
+* Ensure your PR passes all Github checks
+* Review the generated AWS Amplify preview site\
 _Note: Language toggle not supported in this preview_
 <br>
 
@@ -13,8 +13,8 @@ _Note: not mandatory, but it's best practice_
 <br>
 
 > **FINAL STEP: Merge branch into staging**
-* Click **Squash and merge**, to merge your branch into the `staging` branch.\
-_Hint: If you don't see **Squash and merge**, click the dropdown arrow._
+* Click **Squash and merge**, to merge your branch into the `staging` branch\
+_Hint: If you don't see **Squash and merge**, click the dropdown arrow_
 <br>
 <br>
 
@@ -41,8 +41,8 @@ via the [Releases](https://github.com/cds-snc/resources-ressources/releases) pag
 
 > **STEP 3: Obtain approvals**\
 via the pull request page
-* Request reviews from team members.
-* Wait for approvals.
+* Request reviews from team members
+* Wait for approvals
 <br>
 
 
