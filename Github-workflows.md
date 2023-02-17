@@ -33,7 +33,7 @@ The release template has some handy information, including links to test out the
 > **STEP 2: Prepare release notes**\
 via the [Releases](https://github.com/cds-snc/resources-ressources/releases) page
 * Click **Draft a new release**
-* Write what's "New and improved" and "fixes"
+* Describe the release with what's "New and improved" and "fixes"
 <br>
 
 > **STEP 3: Obtain approvals**\
@@ -68,6 +68,9 @@ via the draft release page
 * Set Release title\
 _Format: vX.X.X - Month DD, YYYY [phase]_\
 _Example: [v2.2.0 - January 26, 2023 [Alpha II]](https://github.com/cds-snc/resources-ressources/releases/tag/v2.2.0)_
+* Ensure **Set as a pre-release** is not checked
+* Ensure **Set as the latest release** is checked
+* Click **Publish release**
 <br>
 
 > **FINAL STEP: Tidy up**
