@@ -20,9 +20,8 @@ _Hint: If you don't see **Squash and merge**, click the dropdown arrow._
 
 
 # How to: Update Prod
-
-<br>
-This walkthrough will enable you update the production website by creating a release via Github.
+\
+This walkthrough will enable you update the production website by creating a release via Github.\
 <br>
 
 > **STEP 1: Create a release pull request**\
