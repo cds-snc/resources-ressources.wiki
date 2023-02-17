@@ -75,6 +75,6 @@ _Example: [v2.2.0 - January 26, 2023 [Alpha II]](https://github.com/cds-snc/reso
 
 > **FINAL STEP: Tidy up**
 
-* Check everything
-* Status monitors
+* Check prod site
+* Check status monitors
 * Send an update on slack
