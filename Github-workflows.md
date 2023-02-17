@@ -19,7 +19,7 @@ _Hint: If you don't see **Squash and merge**, click the dropdown arrow._
 <br>
 
 
-# How to: Create a release
+# How to: Release to Prod
 
 > **STEP 1: Create a release pull request**\
 [Release Pull Request template](https://github.com/cds-snc/resources-ressources/compare/main...staging?template=release_template.md)
@@ -49,7 +49,7 @@ _Important: Do not merge using **Squash and merge**_
 <br>
 
 > **STEP 5: Tag the pull request**\
-via Mac Terminal
+via Mac Terminal [main branch]
 * Run:
 ```
 git tag -a <version number> -m <description>
