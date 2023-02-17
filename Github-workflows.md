@@ -54,7 +54,9 @@ via the pull request page
 * Click **Create a merge commit** to merge\
 _Important: Do not merge using **Squash and merge**_
 
-> **STEP 5: Tag the PR**
+> **STEP 5: Tag the PR**\
+via Mac Terminal
+* 
 
 > **STEP 6: Publish the release notes**
 Update the drafted release notes by linking it to the correct tag and publish the release
