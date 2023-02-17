@@ -22,13 +22,12 @@ _Hint: If you don't see **Squash and merge**, click the dropdown arrow._
 # How to: Create a release
 
 > **STEP 1: Create a release pull request**\
-[**Create a Release Pull Request**](https://github.com/cds-snc/resources-ressources/compare/main...staging?template=release_template.md) - use this for your own convenience, it's prepopulated with the branches and release template.
+[Release Pull Request template](https://github.com/cds-snc/resources-ressources/compare/main...staging?template=release_template.md)
 * Create a pull request\
 _Note: Ensure "base:`main` <- compare:`staging`" aka "into `main` from `staging`"_
 * Set release subject\
 _Format: `[Release] <Descriptive title>`_
-
-The release template has some handy information, including links to test out the changes scheduled for release.
+<br>
 
 > **STEP 2: Prepare release notes**\
 via the [Releases](https://github.com/cds-snc/resources-ressources/releases) page
