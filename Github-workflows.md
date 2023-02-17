@@ -67,7 +67,7 @@ via the draft release page
 * Click **Choose a tag**, to set the tag
 * Set Release title\
 _Format: vX.X.X - Month DD, YYYY [phase]_\
-_Example: v2.2.0 - January 26, 2023 [Alpha II]_
+_Example: [v2.2.0 - January 26, 2023 [Alpha II]](https://github.com/cds-snc/resources-ressources/releases/tag/v2.2.0)_
 <br>
 
 > **FINAL STEP: Tidy up**
