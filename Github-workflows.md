@@ -38,6 +38,7 @@ git push --tags
 > **STEP 2: Prepare release notes**\
 via the [Releases](https://github.com/cds-snc/resources-ressources/releases) page
 * Click **Draft a new release**
+* Write what's "New and improved" and "fixes"
 <br>
 
 > **STEP 3: Obtain approvals**\
