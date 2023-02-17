@@ -37,17 +37,19 @@ I find it useful to update the tag instructions with the new version number as w
 git tag -a vx.x.x -m "<Descriptive title listing the changes to be released>"
 git push --tags
 ```
-> **STEP 2: Prepare release notes**
-* Go to [Releases](https://github.com/cds-snc/resources-ressources/releases)
+> **STEP 2: Prepare release notes**\
+via the [Releases](https://github.com/cds-snc/resources-ressources/releases) page
 * Click **Draft a new release**
 <br>
 
-> **STEP 3: Obtain approvals**
+> **STEP 3: Obtain approvals**\
+via the pull request page
 * Request reviews from team members and wait for approvals
 <br>
 
 
-> **STEP 4. Merge staging into main**
+> **STEP 4. Merge staging into main**\
+via the pull request page
 * Click **Create a merge commit** to merge\
 _Important: Do not merge using **Squash and merge**_
 
