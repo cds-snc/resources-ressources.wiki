@@ -59,6 +59,7 @@ via Mac Terminal
 ```
 git tag -a <version number> -m <description>
 ```
+_Version number format: `vX.X.X`_
 * Then, run
 ```
 git push --tags
