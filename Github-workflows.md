@@ -53,16 +53,19 @@ via the pull request page
 via the pull request page
 * Click **Create a merge commit** to merge\
 _Important: Do not merge using **Squash and merge**_
+<br>
 
 > **STEP 5: Tag the PR**\
 via Mac Terminal
 * 
+<br>
 
 > **STEP 6: Publish the release notes**
-Update the drafted release notes by linking it to the correct tag and publish the release
+*Update the drafted release notes by linking it to the correct tag and publish the release
+<br>
 
-### 6. You're done
+> **FINAL STEP: Tidy up**
 
-- Check everything
-- Status monitors
-- Send an update on slack
+* Check everything
+* Status monitors
+* Send an update on slack
