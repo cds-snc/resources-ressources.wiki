@@ -21,16 +21,14 @@ _Hint: If you don't see **Squash and merge**, click the dropdown arrow._
 
 # How to: Create a release
 
-> **STEP 1: Create a Release PR**
+> **STEP 1: Create a Release PR**\
 [**Create a Release Pull Request**](https://github.com/cds-snc/resources-ressources/compare/main...staging?template=release_template.md) - use this for your own convenience, it's prepopulated with the branches and release template.
-
-
-To create a release, you will first have to create a pull request to merge `staging` into `main`, using the release template. The link above makes it easy for you to do so.
+* Create a pull request\
+_Note: Ensure "base:`main` <- compare:`staging`" aka "into `main` from `staging`"_
+* Set release subject\
+_Format: `[Release] <Descriptive title>`_
 
 The release template has some handy information, including links to test out the changes scheduled for release.
-
-Use the following format for the subject of your PR:
-`[RELEASE] <Descriptive title listing the changes to be released>`
 
 I find it useful to update the tag instructions with the new version number as well:
 ```
@@ -57,7 +55,10 @@ _Important: Do not merge using **Squash and merge**_
 
 > **STEP 5: Tag the PR**\
 via Mac Terminal
-* 
+* Run:
+```
+git tag -a <version number> -m <description>
+```
 <br>
 
 > **STEP 6: Publish the release notes**
