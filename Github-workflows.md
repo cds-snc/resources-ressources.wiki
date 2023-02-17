@@ -12,7 +12,7 @@ _Note: Language toggle not supported in this preview_
 _Note: not mandatory, but it's best practice_
 <br>
 
-> **FINAL STEP: Merge**
+> **FINAL STEP: Squash and merge**
 * Click **Squash and merge**, to merge your branch into the `staging` branch.\
 _Hint: If you don't see **Squash and merge**, click the dropdown arrow._
 <br>
