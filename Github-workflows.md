@@ -44,7 +44,8 @@ via the [Releases](https://github.com/cds-snc/resources-ressources/releases) pag
 
 > **STEP 3: Obtain approvals**\
 via the pull request page
-* Request reviews from team members and wait for approvals
+* Request reviews from team members.
+* Wait for approvals.
 <br>
 
 
