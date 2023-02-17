@@ -21,7 +21,7 @@ _Hint: If you don't see **Squash and merge**, click the dropdown arrow._
 
 # How to: Create a release
 
-> **STEP 1: Create a Release PR**\
+> **STEP 1: Create a release pull request**\
 [**Create a Release Pull Request**](https://github.com/cds-snc/resources-ressources/compare/main...staging?template=release_template.md) - use this for your own convenience, it's prepopulated with the branches and release template.
 * Create a pull request\
 _Note: Ensure "base:`main` <- compare:`staging`" aka "into `main` from `staging`"_
@@ -53,11 +53,15 @@ via the pull request page
 _Important: Do not merge using **Squash and merge**_
 <br>
 
-> **STEP 5: Tag the PR**\
+> **STEP 5: Tag the pull request**\
 via Mac Terminal
 * Run:
 ```
 git tag -a <version number> -m <description>
+```
+* Then, run
+```
+git push --tags
 ```
 <br>
 
