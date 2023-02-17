@@ -21,7 +21,7 @@ _Hint: If you don't see **Squash and merge**, click the dropdown arrow._
 
 # How to: Create a release
 
-### 1. Create a Release PR
+> **STEP 1: Create a Release PR**
 [**Create a Release Pull Request**](https://github.com/cds-snc/resources-ressources/compare/main...staging?template=release_template.md) - use this for your own convenience, it's prepopulated with the branches and release template.
 
 
@@ -37,13 +37,19 @@ I find it useful to update the tag instructions with the new version number as w
 git tag -a vx.x.x -m "<Descriptive title listing the changes to be released>"
 git push --tags
 ```
+> **STEP 2: Prepare release notes**
+* Go to [Releases](https://github.com/cds-snc/resources-ressources/releases)
+* Click **Draft a new release**
+<br>
 
-### 2. Obtain approvals
+> **STEP 3: Obtain approvals**
+* Request reviews from team members and wait for approvals
+<br>
 
-#### 2a Prepare release notes
 
-### 3. Merge the PR
-Use merge commit (do not squash commits)
+> **STEP 4. Merge staging into main**
+* Click **Create a merge commit** to merge\
+_Important: Do not merge using **Squash and merge**_
 
 ### 4. Tag the PR
 
