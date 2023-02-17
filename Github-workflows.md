@@ -19,7 +19,9 @@ _Hint: If you don't see **Squash and merge**, click the dropdown arrow._
 <br>
 
 
-# How to: Update Prod aka Release
+# How to: Update Prod
+
+This walkthrough will enable you update the production website by creating a release via Github.
 
 > **STEP 1: Create a release pull request**\
 [Release Pull Request template](https://github.com/cds-snc/resources-ressources/compare/main...staging?template=release_template.md)
