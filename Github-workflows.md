@@ -1,4 +1,4 @@
-# How to: Create a pull request
+# How to: Update staging
 
 > **STEP 1: Conduct pre-merge checks**
 * Ensure your branch is merging into the `staging` branch.
