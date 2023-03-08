@@ -39,7 +39,8 @@ An external resource link is a UI component that points to a webpage on another 
 * Click **Content**, located in nav bar
 <br>
 
-> **STEP 2: Find the resource you want to add the link to**
+> **STEP 2: Find the resource you want to add the link to**\
 > on Content page
+* 
 
 
