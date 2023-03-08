@@ -13,6 +13,10 @@ An external resource link is a UI component that points to a webpage on another 
 * Link to CDS blog posts
 <br>
 
+**Possible future use case**
+* Link to documents and slides (e.g. Google Docs)
+<br>
+
 **Why are external resource links distinct from related resources?**
 * External resources links (a.k.a. "Examples of our work") have a metaphoric child-parent relationship with a resource. 
 * Related resources have a metaphoric sibling-sibling with a resource.
