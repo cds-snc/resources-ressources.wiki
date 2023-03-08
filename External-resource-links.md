@@ -10,9 +10,9 @@ An external resource link is a UI component that points to a webpage on another 
 **Why are external resource links distinct from related resources?**
 
 
-***
+
 
 
 # For designers
-## How to: Create a new external resource link
+## How to: Create an external resource link
 
