@@ -1,3 +1,6 @@
 # About
 
-## What are external resource links?
+## What?
+
+
+## Why?
