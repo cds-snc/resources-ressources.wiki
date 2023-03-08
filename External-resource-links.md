@@ -18,7 +18,7 @@ An external resource link is a UI component that points to a webpage on another 
 
 > **STEP 1: Go to Content tab**\
 > in Contentful
-* Click Content, located in the nav bar
+* Click **Content**, located in the nav bar
 <br>
 
 > **STEP 2: Add External Resource**\
@@ -27,7 +27,7 @@ An external resource link is a UI component that points to a webpage on another 
 * Scroll, then select **External Resource**
 <br>
 
-> **FINAL STEP: Fill and save**
+> **FINAL STEP: Fill and save**\
 > in Editor view
 * Fill out the fields - _all fields mandatory_
 * Click **Publish**, to save or click back arrow to save as draft
