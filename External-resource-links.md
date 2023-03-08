@@ -1,6 +1,5 @@
 # About
 
-## What?
+An external resource link is a UI component that points to a webpage on another website. 
 
-
-## Why?
+Why is this component needed?
