@@ -16,3 +16,6 @@ An external resource link is a UI component that points to a webpage on another 
 # For designers
 ## How to: Create an external resource link
 
+> ### STEP 1: Go to Content tab
+> in Contentful
+
