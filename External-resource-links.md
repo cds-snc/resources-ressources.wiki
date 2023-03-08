@@ -30,5 +30,5 @@ An external resource link is a UI component that points to a webpage on another 
 > **FINAL STEP: Fill and save**\
 > in Editor view
 * Fill out the fields - _all fields mandatory_
-* Click **Publish**, to save or click back arrow to save as draft
+* Click **Publish** to save or click back arrow to save as draft
 
