@@ -25,10 +25,21 @@ An external resource link is a UI component that points to a webpage on another 
 > on Content page
 * Click **Add Entry**
 * Scroll, then select **External Resource**
+* Fill out the fields - _all fields mandatory_
 <br>
 
-> **FINAL STEP: Fill and save**\
+> **FINAL STEP: Save changes**\
 > in Editor view
-* Fill out the fields - _all fields mandatory_
 * Click **Publish** to save or click back arrow to save as draft
+<br>
+
+## How to: Add an external resource link to a resource
+> **STEP 1: Go to Content tab**\
+> in Contentful
+* Click **Content**, located in nav bar
+<br>
+
+> **STEP 2: Find the resource you want to add the link to**
+> on Content page
+
 
