@@ -25,7 +25,7 @@ An external resource link is a UI component that points to a webpage on another 
 > on Content page
 * Click **Add Entry**
 * Scroll, then select **External Resource**
-* Fill out the fields - _all fields mandatory_
+* Fill out the fields
 <br>
 
 > **FINAL STEP: Save changes**\
