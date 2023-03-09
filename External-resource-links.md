@@ -57,6 +57,7 @@ An external resource link is a UI component that points to a webpage on another 
 > on resource's Editor page
 * Scroll to find **External Resources** field
 * Click **Add existing content**
+<br>
 
 > **FINAL STEP: Save changes**
 * Click **Publish changes** to save
