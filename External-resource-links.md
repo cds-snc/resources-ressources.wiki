@@ -64,7 +64,8 @@ An external resource link is a UI component that points to a webpage on another 
 <br>
 
 ## Component mocks
-View the [design mocks](https://www.figma.com/file/AVmCvoB3Xg7tX5iRDdPNC2/Alpha-II?node-id=482%3A528&t=QYvDABFYJETuZNBa-0) in Figma
+View the [design mocks](https://www.figma.com/file/AVmCvoB3Xg7tX5iRDdPNC2/Alpha-II?node-id=482%3A528&t=QYvDABFYJETuZNBa-0) in Figma\
+<br>
 
 # For developers
 ## Component file
