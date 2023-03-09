@@ -23,8 +23,7 @@ An external resource link is a UI component that points to a webpage on another 
 * Related resources have a metaphoric sibling-sibling with a resource.
 
 <img width="500" alt="Screenshot 2023-03-03 at 3 19 27 PM (1)" src="https://user-images.githubusercontent.com/11035629/223873175-10cb9b8a-37c9-4b65-9e5d-b65828728d89.png">
-
-
+<br>
 
 
 # For designers
@@ -62,4 +61,8 @@ An external resource link is a UI component that points to a webpage on another 
 > **FINAL STEP: Save changes**
 * Click **Publish changes** to save
 
+<br>
 
+# For developers
+## Component file
+[ExternalResourceListItem.vue](https://github.com/cds-snc/resources-ressources/blob/staging/app/components/list-items/ExternalResourceListItem.vue) 
