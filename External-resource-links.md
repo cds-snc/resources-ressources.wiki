@@ -11,7 +11,7 @@ An external resource link is a UI component that points to a webpage on another 
 
 **Current use case**
 * Present "Examples from our work"
-* Link to CDS blog posts
+* Link to CDS blog posts and government documentation
 <br>
 
 **Possible future use case**
