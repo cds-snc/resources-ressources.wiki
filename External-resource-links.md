@@ -3,7 +3,7 @@
 An external resource link is a UI component that points to a webpage on another website. \
 <img width="350" alt="Screenshot 2023-03-08 at 6 42 18 PM" src="https://user-images.githubusercontent.com/11035629/223877930-9bada188-c716-40a6-b94f-02d7314ea32e.png">
 
-**Development rationale**
+**Purpose**
 
 * To be able to share / link to external resources
 * To be able to communicate and set expectations for the user that an interaction with the link will leave the website
