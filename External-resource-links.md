@@ -48,13 +48,17 @@ An external resource link is a UI component that points to a webpage on another 
 <br>
 
 ## How to: Add an external resource link to a resource
-> **STEP 1: Go to Content tab**\
-> in Contentful
-* Click **Content**, located in nav bar
+> **STEP 1: Go to the resource you want to add the link to**\
+> on Content page
+* Search or filter to find resource
 <br>
 
-> **STEP 2: Find the resource you want to add the link to**\
-> on Content page
-* 
+> **STEP 2: Add External Resource to resource**\
+> on resource's Editor page
+* Scroll to find **External Resources** field
+* Click **Add existing content**
+
+> **FINAL STEP: Save changes**
+* Click **Publish changes** to save
 
 
