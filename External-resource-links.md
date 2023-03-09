@@ -23,7 +23,7 @@ An external resource link is a UI component that points to a webpage on another 
 * Related resources have a metaphoric sibling-sibling with a resource.
 
 <img width="500" alt="Screenshot 2023-03-03 at 3 19 27 PM (1)" src="https://user-images.githubusercontent.com/11035629/223873175-10cb9b8a-37c9-4b65-9e5d-b65828728d89.png">\
-_Fig. resource relation model (feat. Anik Brazeau)_
+_Fig. resource relation model (source: Anik Brazeau)_
 <br>
 
 
