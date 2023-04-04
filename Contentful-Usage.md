@@ -1,3 +1,9 @@
+# Adding images into content (embedded images)
+
+.....
+....
+...
+
 # Contentful Previews
 
 Contentful previews enable work in progress on Contentful to be rendered on a dedicated preview environment without the need for content to be in the published stage and shown in the staging environment.
