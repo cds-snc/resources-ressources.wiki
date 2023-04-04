@@ -1,9 +1,3 @@
-# Adding images into content (embedded images)
-
-.....
-....
-...
-
 # Contentful Previews
 
 Contentful previews enable work in progress on Contentful to be rendered on a dedicated preview environment without the need for content to be in the published stage and shown in the staging environment.
@@ -47,3 +41,17 @@ npm run start
 
 ### FAQ
 **Can I see UI and other frontend updates in Preview?**
+
+
+# Adding images into content (embedded images)
+**_WIP (Work in progress)_**
+
+![Screenshot 2023-04-04 at 9 52 46 AM](https://user-images.githubusercontent.com/916044/229862940-000a5972-9970-49d9-a47a-0dd3b55deff1.png)
+
+![Screenshot 2023-04-04 at 9 52 59 AM](https://user-images.githubusercontent.com/916044/229862945-b119076b-69b1-4012-a384-5f43b328ad87.png)
+
+![Screenshot 2023-04-04 at 9 53 17 AM](https://user-images.githubusercontent.com/916044/229862957-1a0f421b-a658-430f-ab98-e16d944c6ef7.png)
+
+![Screenshot 2023-04-04 at 9 53 54 AM](https://user-images.githubusercontent.com/916044/229862969-ef8cfb98-2544-467e-b837-96e6c131bf08.png)
+
+.....
